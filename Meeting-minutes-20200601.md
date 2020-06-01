@@ -1,5 +1,5 @@
 
-##　Kubeflow Inference 
+Kubeflow Inference 
 
 * Kubeflow在Model Serving有提供幾種服務可以選
   * TensorFlow Serving
@@ -45,7 +45,9 @@ spec:
 * 準備一套 applience 專門做 Kubeflow(KFS)的inference測試，KFServing不一定是佈署在這裡，applience應該只是被服務的，待實做後釐清架構。
 
 
-2. 目前手邊有兩套 Applience 設定安裝已完成(包含TX2 router)
+***
+
+目前手邊有兩套 Applience 設定安裝已完成(包含TX2 router)
 
    需求:
 
