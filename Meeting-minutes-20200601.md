@@ -11,7 +11,7 @@ Kubeflow Inference
         - Model Explanations
         - optional Pre/Post processing
 
-  	- KFS在kubeflow安裝後就包在裡面，本身也可以單獨在K8S上透過kubectl安裝使用
+* KFS在kubeflow安裝後就包在裡面，本身也可以單獨在K8S上透過kubectl安裝使用
 		https://raw.githubusercontent.com/kubeflow/kfserving/master/install/0.2.2/kfserving.yaml
 
 
