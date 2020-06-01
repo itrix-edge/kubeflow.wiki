@@ -26,7 +26,11 @@ Kubeflow Inference
 
 * KFS在kubeflow0.7部署完後就包在裡面，可以直接使用，本身也可以單獨在K8S上透過kubectl安裝使用。
   * https://raw.githubusercontent.com/kubeflow/kfserving/master/install/0.2.2/kfserving.yaml
-* 使用 KFServing 方法就是使用他提供的 CRD 來完成部署，並且只要提供模型的位置即可。
+* 使用 KFServing 來部署模型的方法就是使用他提供的 CRD 來寫一個 CRD spec完成部署，並且只要提供模型的位置即可。
+* 在部署前須先在在 kubeflow namespace 標上 label
+```
+$ kubectl label namespace kubeflow serving.kubeflow.org/inferenceservice=enabled
+```
   * kubectl apply -f model.yaml
 ```yml
 apiVersion: "serving.kubeflow.org/v1alpha2"
