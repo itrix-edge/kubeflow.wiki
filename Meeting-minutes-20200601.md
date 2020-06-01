@@ -22,7 +22,7 @@ Kubeflow Inference
       * Model Explanations
       * optional Pre/Post processing
 
-  * KFS在kubeflow0.7部署完後就包在裡面，可以直接使用，本身也可以單獨在K8S上透過kubectl安裝使用。
+  * KFS在Kubeflow 0.7部署完後就包在裡面，可以直接使用，本身也可以單獨在K8S上透過kubectl安裝使用。
 ```
 TAG=0.2.2
 CONFIG_URI=https://raw.githubusercontent.com/kubeflow/kfserving/master/install/$TAG/kfserving.yaml
@@ -47,7 +47,7 @@ spec:
 ```
 
 
-* 需確認我們的架構應用中KFServing是放在Edge端還是Cloud端，目前推測應該會連同整套kubeflow放在cloud端。(不需要單獨安裝)(Traing在cloud)
+* 需確認我們的架構應用中KFServing是放在Edge端還是Cloud端，目前推測應該會連同整套Kubeflow放在cloud端。
 * 準備一套Edge applience專門做Kubeflow(KFS)的inference測試，KFServing放在哪才能讓Edge端完成inference，待實做後釐清。
 
 Reference:
