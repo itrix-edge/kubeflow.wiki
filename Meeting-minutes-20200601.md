@@ -14,9 +14,8 @@ Kubeflow Inference
   * Kubeflow 0.7 主要新功能 KFServing
 
   * Tensorflow Serving 只能支援 Tensorflow 產出的模型，KFServing 作為工具箱提供了通用的介面使KFServing盡力支援不同的 Framework。
-  * Tensorflow Serving 直接透過 Docker 部署服務沒辦法維護服務的可用性與彈性。 KFServing 搭配 Kubernetes ，服務將以 pod/service 存在，即可直接交由 Kubernetes 來維護 pod 生命週期，並且可以做到auto-sacling應付流量，或是rolling update( 0-down-time)來更新模型。
-
   * ![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
+  * Tensorflow Serving 直接透過 Docker 部署服務沒辦法維護服務的可用性與彈性。 KFServing 搭配 Kubernetes ，服務將以 pod/service 存在，即可直接交由 Kubernetes 來維護 pod 生命週期，並且可以做到auto-sacling應付流量，或是rolling update( 0-down-time)來更新模型。
 
   * KFServing具有以下特點
       * Serverless ML inference
