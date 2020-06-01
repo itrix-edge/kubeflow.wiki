@@ -28,7 +28,7 @@ Kubeflow Inference
   * https://raw.githubusercontent.com/kubeflow/kfserving/master/install/0.2.2/kfserving.yaml
 * 使用 KFServing 方法就是使用他提供的 CRD 來完成部署，並且只要提供模型的位置即可。
   * kubectl apply -f model.yaml
-、、、
+```yml
 apiVersion: "serving.kubeflow.org/v1alpha2"
 kind: "InferenceService"
 metadata:
@@ -38,7 +38,7 @@ spec:
     predictor:
       tensorflow:
         storageUri: "gs://kfserving-samples/models/tensorflow/flowers"
-、、、
+```
 
 
 * 需確認KFS是放在 EDGE端 還是Cloud端，目前看起來Training應該會放在cloud端。如果放在EDGE端，就要單獨安裝。
