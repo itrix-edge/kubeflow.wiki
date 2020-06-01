@@ -47,8 +47,8 @@ spec:
 ```
 
 
-* 需確認KFS是放在 EDGE端 還是Cloud端，目前看起來Training應該會放在cloud端。如果放在EDGE端，就要單獨安裝。
-* 準備一套 applience 專門做 Kubeflow(KFS)的inference測試，KFServing不一定是佈署在這裡，applience應該只是被服務的，待實做後釐清架構。
+* 需確認我們的架構應用中KFServing是放在Edge端還是Cloud端，目前推測應該會連同整套kubeflow放在cloud端。(不需要單獨安裝)(Traing在cloud)
+* 準備一套Edge applience專門做Kubeflow(KFS)的inference測試，KFServing放在哪才能讓Edge端完成inference，待實做後釐清。
 
 Reference:
 [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/#minimum-system-requirements)
