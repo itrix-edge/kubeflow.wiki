@@ -16,7 +16,7 @@ Kubeflow Inference
   * Tensorflow Serving 只能支援 Tensorflow 產出的模型，KFServing 作為工具箱提供了通用的介面使KFServing盡力支援不同的 Framework。
   * Tensorflow Serving 直接透過 Docker 部署服務沒辦法維護服務的可用性與彈性。 KFServing 搭配 Kubernetes ，服務將以 pod/service 存在，即可直接交由 Kubernetes 來維護 pod 生命週期，並且可以做到auto-sacling應付流量，或是rolling update( 0-down-time)來更新模型。
 
-![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
+  * ![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
 
   * KFServing具有以下特點
       * Serverless ML inference
@@ -24,14 +24,14 @@ Kubeflow Inference
       * Model Explanations
       * optional Pre/Post processing
 
-　　* KFS在kubeflow0.7部署完後就包在裡面，可以直接使用，本身也可以單獨在K8S上透過kubectl安裝使用。
-  　　* https://raw.githubusercontent.com/kubeflow/kfserving/master/install/0.2.2/kfserving.yaml
-　　* 使用 KFServing 來部署模型的方法就是使用他提供的 CRD 來寫一個 CRD spec完成部署，並且只要提供模型的位置即可。
-　　* 在部署前須先在在 kubeflow namespace 標上 label
+  * KFS在kubeflow0.7部署完後就包在裡面，可以直接使用，本身也可以單獨在K8S上透過kubectl安裝使用。
+  　https://raw.githubusercontent.com/kubeflow/kfserving/master/install/0.2.2/kfserving.yaml
+  * 使用 KFServing 來部署模型的方法就是使用他提供的 CRD 來寫一個 CRD spec完成部署，並且只要提供模型的位置即可。
+  * 在部署前須先在在 kubeflow namespace 標上 label
 ```
 $ kubectl label namespace kubeflow serving.kubeflow.org/inferenceservice=enabled
 ```
-　　* kubectl apply -f model.yaml
+  * kubectl apply -f model.yaml
 ```yml
 apiVersion: "serving.kubeflow.org/v1alpha2"
 kind: "InferenceService"
