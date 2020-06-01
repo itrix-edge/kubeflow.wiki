@@ -1,4 +1,3 @@
-Weekly work report:
 
 Kubeflow Inference 
 
