@@ -18,7 +18,7 @@ Kubeflow Inference
 
 ![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
   * 特點
-  *     Serverless ML inference
+        Serverless ML inference
         Canary rollout
         Model Explanations
         optional Pre/Post processing
