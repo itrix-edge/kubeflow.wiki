@@ -6,7 +6,7 @@ Kubeflow Inference
   * Kubeflow 0.7 主要新功能 KFServing
 ![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
 * KFServing主要做model deploy的life cycle 
-        - Serverless ML inference
+  *     - Serverless ML inference
         - Canary rollout
         - Model Explanations
         - optional Pre/Post processing
