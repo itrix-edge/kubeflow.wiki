@@ -10,7 +10,7 @@ Kubeflow Inference
   * BentoML
 
 
-* 目前針對KFServing深入研究
+* 目前會針對KFServing持續深入研究
   * Kubeflow 0.7 主要新功能 KFServing
 
   * Tensorflow Serving 只能支援 Tensorflow 產出的模型，KFServing 作為工具箱提供了通用的介面使KFServing盡力支援不同的 Framework。![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
