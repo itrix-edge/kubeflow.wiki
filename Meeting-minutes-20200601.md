@@ -17,7 +17,7 @@ Kubeflow Inference
   * Tensorflow Serving 直接透過 Docker 部署服務沒辦法維護服務的可用性與彈性。 KFServing 搭配 Kubernetes ，服務將以 pod/service 存在，即可直接交由 Kubernetes 來維護 pod 生命週期，並且可以做到auto-sacling應付流量，或是rolling update( 0-down-time)來更新模型。
 
 ![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
-
+  * 特點
   *     Serverless ML inference
         Canary rollout
         Model Explanations
