@@ -45,7 +45,22 @@ spec:
 * 準備一套 applience 專門做 Kubeflow(KFS)的inference測試，KFServing不一定是佈署在這裡，applience應該只是被服務的，待實做後釐清架構。
 
 
-2. Change lab Kubernetes cluster from R10(Wistron) machine room to CDC(R530) machine room
+2. 目前手邊有兩套 Applience 設定安裝已完成(包含TX2 router)
+
+   需求:
+
+      1.放在不是手邊的地方 
+                 - 不要放在可以輕易重開機的地方來解決問題   
+		 - 討論過是否放在203的小房間，還是機房。
+	         - 其實現在開發階段還是需要放在手邊。但如果開發階段就要放在摸不到的地方，應該把目前辦公室桌上那兩套放進小房間。
+
+      2.未來有一個NAT_IP對外網提供服務 
+                - 針對小夫的軟體開發測試，如何讓兩套applience底下的應用服務能溝通，讓辦公室和機房的applience能夠模擬異地連線。  
+ 		- 和IT開會討論，因為機殼還沒訂製現在是裸板狀態，空間不夠需要購買承板。另外還需要電源轉接頭(機房是220V插孔)。 
+ 		- IT只需要提供NAT即可
+
+      3.供 Kubeflow使用 
+
 
 
 
