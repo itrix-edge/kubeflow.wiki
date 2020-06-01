@@ -7,7 +7,7 @@ The Kubernetes cluster must meet the following minimum requirements:
 * Y
   * 4
 information about compatibility between Kubeflow and Kubernetes versions.
-![](https://i.imgur.com/rhYUKgU.png)
+![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
 
 2. Change lab Kubernetes cluster from R10(Wistron) machine room to CDC(R530) machine room
 
