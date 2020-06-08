@@ -14,6 +14,9 @@ Kubeflow Inference
   * Kubeflow 0.7 主要新功能 KFServing
 
   * Tensorflow Serving 只能支援 Tensorflow 產出的模型，KFServing 作為工具箱提供了通用的介面使KFServing盡力支援不同的 Framework。![](https://miro.medium.com/max/1400/0*7Golk6W36HfWWDtx)
+    *KFServing 底層由 Knative 與 istio 實作，因此可以做到同時部署兩個版本的模型進行 金絲雀部署 (canary deployment) 。
+    * 使用Istio(完成認證與權限管理，使Kubeflow可以達成Multi-user使用情境)(管理叢集內的服務網路路由，以及進入服務的外部連接)
+    * Knative使用 Kubernetes與Istio的功能，提供更完整的Serverless平台。(自動擴展與調整工作負載的大小)(將運行服務(Running services)綁定到事件生態系統(Eventing ecosystems)(為函式、應用程式與容器建立事件。)
   * Tensorflow Serving 直接透過 Docker 部署服務沒辦法維護服務的可用性與彈性。 KFServing 搭配 Kubernetes ，服務將以 pod/service 存在，即可直接交由 Kubernetes 來維護 pod 生命週期，並且可以做到auto-sacling應付流量，或是rolling update( 0-down-time)來更新模型。
 
   * KFServing具有以下特點
