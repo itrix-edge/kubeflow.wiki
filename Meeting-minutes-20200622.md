@@ -11,7 +11,7 @@ Kubeflow Inference
   * 目前透過kubeflow來部署會遇到許多問題，暫時不花時間研究，因為只差在Istio的服務整合，對pipeline的串接沒有影響。
   * 目前獨立安裝TFServing測試使用正常。
 
-```
+#```
 root@k8s-worker-r530:~# curl -d '{"instances": [1.0, 2.0, 5.0]}' -X POST http://10.172.21.101:8501/v1/models/half_plus_two:predict
 {
     "predictions": [2.5, 3.0, 4.5
