@@ -11,7 +11,7 @@ Kubeflow Inference
   * 測試透過kubeflow來部署TFServing會遇到許多問題，暫時不花時間研究，因為只差在Istio的服務整合，對pipeline的串接方式沒有影響。
   * 測試獨立安裝TFServing，使用本地model可以成功預測。
   * 接下來會先focus在storage的串接。
-  * 是否需要Pytorch Serving
+  * Pytorch Serving
 ```
 root@k8s-worker-r530:~# curl -d '{"instances": [1.0, 2.0, 5.0]}' -X POST http://10.172.21.101:8501/v1/models/half_plus_two:predict
 {
