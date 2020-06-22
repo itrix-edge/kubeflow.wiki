@@ -3,7 +3,7 @@ Kubeflow Inference
 * KFServing v0.2:
   * 目前在kubeflow v1.0 中屬於第一個release的Beta版本。
   * 現在有許多已知的bug issues opening(大部份Bugs與Istio、Knativ整合有關，使API無法導出，且獨立安裝後無法使用)，持續追蹤。
-  * 下一個KFServing版本v0.3已出，預期會整合進下一個kubeflow版本，持續追蹤。
+  * 下一個KFServing版本v0.3已出，預期會整合進下一個kubeflow版本。
   * 依目前我們整個pipeline設計，從 training model--> Edge Client Agent--> Inference  的串接整合方式，未來若要從TFServing改成KFServing可以容易替換。
 
 * TFServing
