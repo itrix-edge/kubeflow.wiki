@@ -1,42 +1,4 @@
-Skip to content
-Search or jump to…
-
-Pull requests
-Issues
-Marketplace
-Explore
- 
-@kevin7674 
-itrix-edge
-/
-kubeflow
-1
-0
-0
- Code
- Issues 1
- Pull requests 0 Actions
- Projects 0
- Wiki
- Security 0
- Insights
- Settings
-Editing Meeting minutes 20200601
-Meeting minutes 20200601
- 
-    
-Edit mode: 
-Markdown
-
 Kubeflow Inference 
-
-* Kubeflow在Model Serving有提供幾種服務可以選
-  * TensorFlow Serving
-  * TensorFlow Batch Prediction
-  * Pytorch Serving
-  * NVIDIA Triton inference Server (TensrortRT)
-  * Seldon Core Service
-  * BentoML
 
 
 * 目前會針對KFServing持續深入研究
@@ -85,43 +47,4 @@ spec:
 Reference:
 [kubeflow](https://www.kubeflow.org/docs/started/k8s/overview/#minimum-system-requirements)
 
-***
-***
-***
 
-
-目前手邊有兩套 Applience 設定安裝已完成(包含TX2 router)
-
-   需求:
-
-1. 放在摸不到的地方 
-    * 不要放在可以輕易重開機的地方來解決問題   
-    * 討論過是否放在203的小房間，還是機房。
-    * 其實現在開發階段還是需要放在手邊。但如果開發階段就要放在摸不到的地方，應該把目前辦公室桌上那兩套放進小房間。
-
-2. 未來有一個NAT_IP對外網提供服務 
-   * 針對小夫的軟體開發測試，如何讓兩套applience底下的應用服務能溝通，讓辦公室和機房的applience能夠模擬異地連線。  
-   * 和IT開會討論，因為機殼還沒訂製現在是裸板狀態，空間不夠需要購買承板。另外還需要電源轉接頭(機房是220V插孔)。 
-   * IT只需要提供NAT即可
-
-3. 供Kubeflow測試使用 
-
-
-
-
-
-
-Edit message
-Write a small message here explaining this change. (Optional)
-© 2020 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
