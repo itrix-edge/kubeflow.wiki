@@ -1,7 +1,7 @@
 Kubeflow Inference 
 
 * pytorch serve:
-  * build pytorch serve docker image for CPU based.
+  * build pytorch serve docker image for CPU based and GPU based.
   * running pytorch serve and expose service API
   * model coinfig
   * running a example inference
