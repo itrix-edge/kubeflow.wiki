@@ -5,8 +5,8 @@ Kubeflow Inference
   * running pytorch serve and expose service API
   * running a example inference
 
-* 機房機櫃
-  * edge appliance 專用機箱
+*Eedge appliance機櫃
+  * Edge appliance 專用機箱
   * 預計7/7號後進116機房
 
 ```
