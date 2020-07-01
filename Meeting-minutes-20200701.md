@@ -6,8 +6,8 @@ Kubeflow Inference
   * running a example inference
 
 *Eedge appliance機櫃
-  * Edge appliance 專用機箱
-  * 預計7/7號後進116機房
+  * 將TX2機盒裝箱到Edge appliance 專用機箱
+  * 已和IT討論空間、電源和網路配置，預計7/7號後進116機房。
 
 ```
 ```
