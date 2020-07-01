@@ -3,6 +3,7 @@ Kubeflow Inference
 * pytorch serve:
   * build pytorch serve docker image for CPU based.
   * running pytorch serve and expose service API
+  * model coinfig
   * running a example inference
 
 Eedge appliance機櫃
